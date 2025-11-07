@@ -1,0 +1,85 @@
+.Opcion3s{
+    height: 100vh;
+    margin: 0;
+    background-image: url(FotosProyecto/Opciones.jpeg); /*Poner la imagen de fondo*/
+    background-size: cover; /* hace que la imagen cubra toda la pantalla */
+    background-repeat: no-repeat; /* hace que la imagen no se repita */
+    background-attachment: fixed;
+    background-position: center; /* hace que la imagen quede centrada */
+}
+.Marron {
+    color: rgba(64, 27, 0);
+    font-family: 'Inter';
+}
+.Blanco{
+    color: white;
+    font-family:'Inter';
+}
+.casa{
+    position: absolute;
+    left: 36.7%;
+    top: 45%;
+    color: rgb(255,255,255,0.7);
+    text-decoration: none;
+    font-size: 46px;
+    border-radius: 50%;
+    padding: 40px 160px;
+    background-color: rgb(0,0,0,0.4);
+    backdrop-filter: blur(2px); /* opcional, da efecto vidrio */
+    border: 3px solid rgba(255,255,255,0.7);
+    font-family:'Inter';
+    font-weight: 1000;
+}
+.cum{
+    position: absolute;
+    top: 45%;
+    color: rgb(255,255,255,0.7);
+    text-decoration: none;
+    font-size: 46px;
+    border-radius: 50%;
+    padding: 40px 170px;
+    background-color: rgb(0,0,0,0.4);
+    backdrop-filter: blur(2px); /* opcional, da efecto vidrio */
+    border: 3px solid rgba(255,255,255,0.7);
+    font-family:'Inter';
+    font-weight: 1000;
+}
+.ot{
+    position: absolute;
+    left: 72%;
+    top: 45%;
+    color: rgb(255,255,255,0.7);
+    text-decoration: none;
+    font-size: 46px;
+    border-radius: 50%;
+    padding: 40px 200px;
+    background-color: rgb(0,0,0,0.4);
+    backdrop-filter: blur(2px); /* opcional, da efecto vidrio */
+    border: 3px solid rgba(255,255,255,0.7);
+    font-family:'Inter';
+    font-weight: 1000;
+}
+.atras{
+    position: absolute;
+    left: 3%;
+    top: 89%;
+    background-color: gray;
+    color: black;
+    font-size: 28px;
+    border-radius: 25px;
+    padding: 24px 70px;
+    text-decoration: none;
+    font-family: 'Ledger';
+    font-weight: 1000;
+}
+.titulo{
+    color: rgb(185, 182, 185);
+    font-family: 'Lato';
+    font-size: 40px;
+    position: absolute;
+    left: 35%;
+    top: 10%;
+    border-radius: 25px;
+    background-color: rgba(121, 121, 121, 0.3);
+    padding: 20px 80px;
+}

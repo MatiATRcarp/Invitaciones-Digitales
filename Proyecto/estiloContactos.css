@@ -1,0 +1,127 @@
+.Contact0s{
+    height: 100vh;
+    margin: 0;
+    background-image: url(./FotosProyecto/Fondo-Opciones.jpeg); /*Poner la imagen de fondo*/
+    background-size: cover; /* hace que la imagen cubra toda la pantalla */
+    background-repeat: no-repeat; /* hace que la imagen no se repita */
+    background-attachment: fixed;
+    background-position: center; /* hace que la imagen quede centrada */
+}
+
+.Marron {
+    color: rgba(64, 27, 0);
+    font-family: 'Inter';
+}
+.Blanco{
+    color: white;
+    font-family:'Inter';
+}
+
+.Logo3{
+  position: absolute;
+  top: -1px;
+  left: 48%;
+  width: 100px; 
+  height: auto;
+}
+.Menu3{
+    display: flex;
+    color: white;
+    position: absolute;
+    left: 38%;
+    top: 20px;
+    font-size: 22px;
+    gap: 40px; /*Espacio entre las palabras*/
+    font-family:'Inter';
+}
+.Menu3a{
+    display: flex;
+    color: white;
+    position: absolute;
+    left: 54%;
+    top: 20px;
+    font-size: 22px;
+    font-family:'Inter';
+}
+.Menu3 a{
+    color: white;
+    text-decoration: none;
+    font-size: bold;
+}
+.Menu3a a{
+    color: white;
+    text-decoration: none;
+    font-size: bold;
+}
+  
+.ti{
+    position: absolute;
+    color: white;
+    font-family: 'Ledger';
+    font-size: 33px;
+    letter-spacing: 2px; /*Separa las palabras*/
+    text-transform: uppercase; /*Pone todo en mayusculas*/
+}
+.invi{
+    top: 11%;
+    left: 43%;
+}
+.digi{
+    top: 15%;
+    left: 45%;
+}
+.n{
+    color: white;
+    position: absolute;
+    font-family:'Inter';
+    left: 45.3%;
+    top: 19%;
+    font-size: 28px;
+}
+.Telefon0{
+    position: absolute;
+    width: 80px;
+    left: 35%;
+    top: 85%;
+}
+.Instagram{
+    position: absolute;
+    width: 80px;
+    left: 35%;
+    top: 65%;
+}
+.Gma1l{
+    position: absolute;
+    width: 110px;
+    left: 34.4%;
+    top: 45%;
+}
+.Q{
+    color: white;
+    position: absolute;
+    font-family:'Inter';
+    left: 35%;
+    top: 30%;
+    font-size: 30px;
+}
+.tele{
+    position: absolute;
+    color: white;
+    font-family:'Lato';
+    left: 41%;
+    top: 86%;
+}
+.ig{
+    position: absolute;
+    color: white;
+    font-family:'Lato';
+    left: 41%;
+    top: 66%;
+}
+.gmail{
+    position: absolute;
+    color: white;
+    font-family:'Lato';
+    left: 41%;
+    top: 46%;
+}

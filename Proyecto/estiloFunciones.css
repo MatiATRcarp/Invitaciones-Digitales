@@ -1,0 +1,265 @@
+h1 {
+    text-align: center;
+    color: rgb(228, 187, 112);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 25px;
+}
+
+body {
+    background-color: rgb(255, 255, 255);
+}
+
+.correo {
+    position: absolute;
+    top: 150px;
+    left: 300px;
+    h2 {
+    position: absolute;
+    top: 80px;
+    left: 00px;
+    color: rgb(228, 187, 112);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    }
+}
+
+.ubicacion {
+    .imgf {
+    position: absolute;
+    top: 148px;
+    left: 695px;
+    }
+    h2 {
+    position: absolute;
+    top: 242px;
+    left: 625px;
+    color: rgb(228, 187, 112);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    }
+}
+
+.camara {
+    .imgg {
+    position: absolute;
+    top: 150px;
+    right: 750px;
+    }
+    h2 {
+    position: absolute;
+    top: 240px;
+    right: 700px;
+    color: rgb(228, 187, 112);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    }
+}
+
+.musical {
+    .imgh {
+    position: absolute;
+    top: 150px;
+    right: 270px;
+    }
+    h2 {
+    position: absolute;
+    top: 245px;
+    right: 240px;
+    color: rgb(228, 187, 112);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    }
+}
+
+.vestimenta {
+    .imgi {
+    position: absolute;
+    top: 400px;
+    left: 300px;
+    }
+    h2 {
+    position: absolute;
+    top: 490px;
+    left: 250px;
+    color: rgb(228, 187, 112);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    } 
+}
+
+.calendario {
+    .imgj {
+    position: absolute;
+    top: 390px;
+    left: 695px;
+    }
+    h2 {
+    position: absolute;
+    top: 490px;
+    left: 625px;
+    color: rgb(228, 187, 112);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    }
+}
+
+.nota {
+    .imgk {
+    position: absolute;
+    top: 400px;
+    right: 760px;
+    }
+    h2 {
+    position: absolute;
+    top: 490px;
+    right: 685px;
+    color: rgb(228, 187, 112);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    }
+}
+
+.regalo {
+    .imgl {
+    position: absolute;
+    top: 390px;
+    right: 270px;
+    }
+    h2 {
+    position: absolute;
+    top: 490px;
+    right: 190px;
+    color: rgb(228, 187, 112);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    }
+}
+
+.plato {
+    .imgm {
+    position: absolute;
+    top: 600px;
+    left: 500px;
+    }
+    h2 {
+    position: absolute;
+    top: 690px;
+    left: 430px;
+    color: rgb(228, 187, 112);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    } 
+}
+
+.volumen {
+    .imgn {
+    position: absolute;
+    top: 600px;
+    left: 925px;
+    }
+    h2 {
+    position: absolute;
+    top: 690px;
+    left: 845px;
+    color: rgb(228, 187, 112);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    }
+}
+
+.reloj {
+    .imgo {
+    position: absolute;
+    top: 600px;
+    right: 500px;
+    }
+    h2 {
+    position: absolute;
+    top: 700px;
+    right: 430px;
+    color: rgb(228, 187, 112);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    }
+}
+
+.corazon {
+    .imgp {
+    position: absolute;
+    top: 800px;
+    left: 500px;
+    }
+    h2 {
+    position: absolute;
+    top: 825px;
+    left: 630px;
+    width: 700px;
+    text-align: center;
+    color: rgb(228, 187, 112);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    }
+}
+
+.corazon2 {
+    .imgq {
+    position: absolute;
+    top: 800px;
+    right: 500px;
+    }
+}
+
+.esquinas {
+    .imga {
+    position: absolute;
+    top: -30px;
+    left: 5px;
+    transform: rotate(-145deg);
+    }
+    .imgb {
+    position: absolute;
+    top: -30px;
+    right: 25px;
+    transform: rotate(-25deg);
+    }
+    .imgc {
+    position: absolute;
+    bottom: -25px;
+    left: 20px;
+    transform: rotate(-200deg);
+    }
+    .imgd {
+    position: absolute;
+    bottom: -30px;
+    right: 5px;
+    transform: rotate(30deg);
+    }
+}
+.continuar{
+    position: absolute;
+    left: 83%;
+    top: 90%;
+    background-color: white;
+    color: black;
+    font-size: 23px;
+    border-radius: 25px;
+    padding: 19px 30px;
+    text-decoration: none;
+    font-family: 'Ledger';
+    font-weight: 900;
+    border: solid black;
+}
+.atras{
+    position: absolute;
+    left: 10%;
+    top: 90%;
+    background-color: white;
+    color: black;
+    font-size: 23px;
+    border-radius: 25px;
+    padding: 19px 30px;
+    text-decoration: none;
+    font-family: 'Ledger';
+    font-weight: 900;
+    border: solid black;
+}

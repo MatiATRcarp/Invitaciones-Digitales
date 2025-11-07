@@ -1,0 +1,133 @@
+.casamient0{
+    height: 100vh;
+    margin: 0;
+    background-image: url(FotosProyecto/Casamiento.png); /*Poner la imagen de fondo*/
+    background-size: cover; /* hace que la imagen cubra toda la pantalla */
+    background-repeat: no-repeat; /* hace que la imagen no se repita */
+    background-attachment: fixed;
+    background-position: center; /* hace que la imagen quede centrada */
+}
+.Marron {
+    color: rgba(64, 27, 0);
+    font-family: 'Inter';
+}
+.Blanco{
+    color: white;
+    font-family:'Inter';
+}
+.tifo{
+    color: white;
+    font-family: 'Lato';
+    font-size: 40px;
+    position: absolute;
+    top: 10%;
+    box-shadow: 49px 90px 50px rgb(19, 11, 11);  ;
+    border: solid white
+}
+.Formulario{
+    background-color: rgb(0, 0, 0, 0.5);
+    padding: 800px 210px;
+    box-shadow: 10px 10px 20px rgb(19, 11, 11);  
+    width: 700px;
+    height: 350px;
+    margin: auto;
+    border: solid white;
+    display: flex;
+    justify-content: center;
+    align-content:space-around;
+}
+
+.input{
+    font-family: 'Inter';
+    display: flex;
+    position: absolute;
+    top: 28%;
+    gap: 26px;
+    flex-direction: column;
+}
+.input input{
+    padding: 10px 100px;
+    background-color: rgb(0, 0, 0, 0.3);
+    color: white;
+    border: solid white;
+    font-size: 30px;
+}
+.continuar{
+    position: absolute;
+    left: 60%;
+    top: 200%;
+    background-color: rgb(0, 0, 0, 0.3);
+    color: white;;
+    font-size: 23px;
+    border-radius: 25px;
+    padding: 19px 30px;
+    text-decoration: none;
+    font-family: 'Ledger';
+    font-weight: 900;
+}
+.atras{
+    position: absolute;
+    left: 30%;
+    top: 200%;
+    background-color: rgb(0, 0, 0, 0.3);
+    color: white;
+    font-size: 23px;
+    border-radius: 25px;
+    padding: 19px 30px;
+    text-decoration: none;
+    font-family: 'Ledger';
+    font-weight: 900;
+}
+label{
+    color: rgb(185, 182, 185);
+    font-size: 30px;
+    font-family: 'Lato';
+    width: auto;
+    background-color: rgb(0, 0, 0, 0.3);
+    padding: 10px 20px;
+    border: solid white;
+    font-weight: 700;
+}
+.input input[type="radio"] {
+  position: relative;
+  left: 45%;
+  top: -88px;
+  
+}
+.si::after {
+  content: "Sí";
+  color: white;
+  font-size: 20px;
+  position: absolute;
+  left: 44%;
+  top: -1px;
+  color: rgb(185, 182, 185);
+  font-weight: 700;
+}
+.no::after {
+  content: "No";
+  color: white;
+  font-size: 20px;
+  position: absolute;
+  left: 44%;
+  top: -8px;
+  color: rgb(185, 182, 185);
+      font-weight: 700;
+}
+::placeholder{
+    position: absolute;
+    left: 3.5%;
+    color: rgb(185, 182, 185);
+    font-weight: 700;
+}
+button{
+  background-color: rgb(0, 0, 0, 0.6);
+  color: white;
+  border: none;
+  position: absolute;
+  left: 60%;
+  top: 200%;
+  border-radius: 25px;
+  font-size: 23px;
+  padding: 20px 50px;
+}

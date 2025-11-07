@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cumpleaños</title>
+    <link rel="stylesheet" href="EstiloCumpleaños.css">
+    <link href="https://fonts.googleapis.com/css2?family=Ledger&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Sail&display=swap" rel="stylesheet">
+</head>
+<body class="cumpleañ0s">
+
+    <h1>
+    <span class="Marron">Invitaciones</span>
+    <span class="Blanco">Digitales</span>
+    </h1>
+        <form action="./FormularioCumpleaños.php" method="post">
+        <div class="Formulario">
+        <h1 class="tifo">Complete con los datos de la Fiesta <br> que desee incluir en la Invitacion </h1>
+
+        <div class="input">    
+            <input type="nombre" name="nombre" placeholder="Nombre de la/el Cumpleañero/a">
+            <input type="fecha" name="fecha" placeholder="Fecha y Hora del Evento">
+            <input type="lugar" name="lugar" placeholder="Lugar del Evento">
+            <label for="cuenta">Cuenta Regresiva para la Fiesta</label>
+            <input type="radio" name="cuenta" class="si">
+            <input type="radio" name="cuenta" class="no">
+            <label for="cancion">Canción de la Tarjeta</label>
+            <input type="radio" name="cancion" class="si">
+            <input type="radio" name="cancion" class="no">
+            <label for="dress">Dress Code</label>
+            <input type="radio" name="dress" class="si">
+            <input type="radio" name="dress" class="no">
+            <label for="sugerencia">Sugerencia de Canciones</label>
+            <input type="radio" name="sugerencia" class="si">
+            <input type="radio" name="sugerencia" class="no">
+            <label for="">Restriccion de Alimentos</label>
+            <input type="radio" name="restriccion" class="si">
+            <input type="radio" name="restriccion" class="no">
+            <label for="guardar">Guardar Alimetos</label>
+            <input type="radio" name="guardar" class="si">
+            <input type="radio" name="guardar" class="no">
+            <label for="confirmacion">Confirmación de Asistencia</label>
+            <input type="radio" name="confirmacion" class="si">
+            <input type="radio" name="confirmacion" class="no">
+            <label for="agenda">Agenda del Evento</label>
+            <input type="radio" name="agenda" class="si">
+            <input type="radio" name="agenda" class="no">
+        </div>
+    
+    </div>
+            <button type="submit">Enviar</button>
+        <a href="./Opciones.html" class="atras">Atras</a>
+    </form>
+</body>
+</html>

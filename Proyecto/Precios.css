@@ -1,0 +1,106 @@
+.Nosotr0s{
+    height: 100vh;
+    margin: 0;
+    background-image: url(./FotosProyecto/Fondo-Opciones.jpeg); /*Poner la imagen de fondo*/
+    background-size: cover; /* hace que la imagen cubra toda la pantalla */
+    background-repeat: no-repeat; /* hace que la imagen no se repita */
+    background-attachment: fixed;
+    background-position: center; /* hace que la imagen quede centrada */
+}
+.Logo2{
+  position: absolute;
+  top: 20px; /* ajustá la altura */
+  left: 48%;
+  width: 100px; /* tamaño del logo */
+  height: auto;
+}
+.Menu2{
+    display: flex;
+    color: white;
+    position: absolute;
+    left: 38%;
+    top: 35px;
+    font-size: 22px;
+    gap: 40px; /*Espacio entre las palabras*/
+    font-family:'Inter';
+}
+.Menu2a{
+    display: flex;
+    color: white;
+    position: absolute;
+    left: 53.5%;
+    top: 35px;
+    font-size: 22px;
+    font-family:'Inter';
+}
+.Menu2 a{
+    color: white;
+    text-decoration: none; /*Le saca el subrayado a las palabras*/
+    font-size: bold;
+}
+.Menu2a a{
+    color: white;
+    text-decoration: none; /*Le saca el subrayado a las palabras*/
+    font-size: bold;
+}
+.Marron {
+    color: rgba(64, 27, 0);
+    font-family: 'Inter';
+}
+.Blanco{
+    color: white;
+    font-family:'Inter';
+}
+.ti{
+    position: absolute;
+    color: white;
+    font-family: 'Ledger';
+    font-size: 33px;
+    letter-spacing: 2px; /*Separa las palabras*/
+    text-transform: uppercase; /*Pone todo en mayusculas*/
+}
+.invi{
+    top: 11%;
+    left: 43%;
+}
+.digi{
+    top: 15%;
+    left: 45%;
+}
+.n{
+    color: white;
+    position: absolute;
+    font-family:'Inter';
+    left: 46.8%;
+    top: 19%;
+    font-size: 28px;
+}
+.Q{
+    color: white;
+    position: absolute;
+    font-family:'Inter';
+    left: 33%;
+    top: 30%;
+    font-family:'Lato';
+}
+.M{
+    position: absolute;
+    color: white;
+    font-family:'Lato';
+}
+.S{
+    top: 40%;
+    left: 34%;
+}
+.U{
+    top: 43%;
+    left: 34%;
+}
+.N{
+    top: 48%;
+    left: 34%;
+}
+.P{
+    top: 51%;
+    left: 34%;
+}

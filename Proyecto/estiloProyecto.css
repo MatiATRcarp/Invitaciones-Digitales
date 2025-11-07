@@ -1,0 +1,149 @@
+.Proyect0{
+    height: 100vh;
+    margin: 0;
+    background-image: url(FotosProyecto/Fondo.jpeg); /*Poner la imagen de fondo*/
+    background-size: cover; /* hace que la imagen cubra toda la pantalla */
+    background-repeat: no-repeat; /* hace que la imagen no se repita */
+    background-attachment: fixed;
+    background-position: center; /* hace que la imagen quede centrada */
+}
+.Logo{
+  position: absolute;
+  top: 20px; /* ajustá la altura */
+  left: 50.5%; /* no sobrepone el logo arriba del texto*/
+  width: 100px; /* tamaño del logo */
+  height: auto;
+}
+.Marron {
+    color: rgba(64, 27, 0);
+    font-family: 'Inter';
+}
+.Blanco{
+    color: white;
+    font-family:'Inter';
+}
+.Menu{
+    display: flex;
+    color: white;
+    position: absolute;
+    left: 38.7%;
+    top: 35px;
+    font-size: 22px;
+    gap: 95px; /*Espacio entre las palabras*/
+    font-family:'Inter';
+}
+.Menu a{
+    color: white;
+    text-decoration: none; /*Le saca el subrayado a las palabras*/
+    font-size: bold;
+}
+.btn{
+    font-size: 23px;
+    border-radius: 25px;
+    padding: 15px 30px;
+    text-decoration: none;
+    color: white;
+    white-space: nowrap; /* Hace que la palabra este en una sola linea*/
+    font-family: 'Ledger';
+    font-weight: 900;
+}
+.-Marron{
+    background-color: #3b1a00;
+}
+.-Blanco{
+    background-color: #888;
+}
+.ti{
+    position: absolute;
+    color: white;
+    font-family: 'Ledger';
+    font-size: 33px;
+    letter-spacing: 2px; /*Separa las palabras*/
+    text-transform: uppercase; /*Pone todo en mayusculas*/
+}
+.digi{
+    top: 15%;
+    left: 45%;
+}
+.invi{
+    top: 12%;
+    left: 43.5%;
+}
+.Inv{
+    position: absolute;
+    color: white;
+    left: 40%;
+    top: 21%;
+    font-family:'Inter';
+}
+.Inv1{
+    position: absolute;
+    color: white;
+    left: 29.3%;
+    top: 24%;
+    font-family:'Inter';
+}
+.Inv2{
+    position: absolute;
+    color: white;
+    left: 45%;
+    top: 27%;
+    font-family:'Inter';
+}
+.Titulo2{
+    position: absolute;
+    color: white;
+    top: 55%;
+    left: 2%;
+    width: 530px;
+    font-family:'Inter';
+}
+.Titulo3{
+    position: absolute;
+    color: white;
+    top: 52%;
+    left: 2%;
+    width: 530px;
+    font-family:'Inter';
+}
+.Parrafo1{
+    position: absolute;
+    color: white;
+    top: 60%;
+    left: 2%;
+    font-family:'Lato';
+}
+.Parrafo2{
+    position: absolute;
+    color: white;
+    top: 63%;
+    left: 2%;
+    font-family:'Lato';
+}
+.Parrafo3{
+    position: absolute;
+    color: white;
+    top: 68%;
+    left: 2%;
+    font-family:'Lato';
+}
+.Parrafo4{
+    position: absolute;
+    color: white;
+    top: 71%;
+    left: 2%;
+    font-family:'Lato';
+}
+.Continuar{
+    position: absolute;
+    left: 90%;
+    top: 90%;
+    background-color: white;
+    color: black;
+    font-size: 23px;
+    border-radius: 25px;
+    padding: 19px 30px;
+    text-decoration: none;
+    font-family: 'Ledger';
+    font-weight: 900;
+}
